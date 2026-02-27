@@ -1,0 +1,237 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:35.66,0:01:41.04,Default,,0,0,0,,BAKI-DOU: THE INVINCIBLE SAMURAI
+Dialogue: 0,0:01:53.01,0:01:55.05,Default,,0,0,0,,That's bad. He's not reacting.
+Dialogue: 0,0:02:01.64,0:02:03.56,Default,,0,0,0,,- What's happening?\N- Seriously?
+Dialogue: 0,0:02:22.66,0:02:23.83,Default,,0,0,0,,{\an8}He's awake!
+Dialogue: 0,0:02:32.92,0:02:35.59,Default,,0,0,0,,He stopped both fists at the start!
+Dialogue: 0,0:02:51.94,0:02:53.90,Default,,0,0,0,,His elbow's wrecked.
+Dialogue: 0,0:02:55.11,0:02:56.86,Default,,0,0,0,,{\i1}Come back.{\i0}
+Dialogue: 0,0:02:57.66,0:02:59.04,Default,,0,0,0,,{\i1}One more strike…{\i0}
+Dialogue: 0,0:02:59.66,0:03:00.83,Default,,0,0,0,,{\i1}Or else…{\i0}
+Dialogue: 0,0:03:05.96,0:03:07.63,Default,,0,0,0,,Just as I thought.
+Dialogue: 0,0:03:07.71,0:03:10.63,Default,,0,0,0,,Musashi picked up the {\i1}seiryuto{\i0}!
+Dialogue: 0,0:03:11.46,0:03:13.63,Default,,0,0,0,,{\i1}It's nothing but a toy.{\i0}
+Dialogue: 0,0:03:15.80,0:03:18.89,Default,,0,0,0,,{\i1}It can't possibly be considered a weapon.{\i0}
+Dialogue: 0,0:03:21.93,0:03:23.89,Default,,0,0,0,,{\i1}The steel is terrible.{\i0}
+Dialogue: 0,0:03:24.68,0:03:27.39,Default,,0,0,0,,{\i1}There's no soul in it.{\i0}
+Dialogue: 0,0:03:28.94,0:03:31.90,Default,,0,0,0,,{\i1}It can serve as a kitchen knife at best.{\i0}
+Dialogue: 0,0:03:47.25,0:03:49.17,Default,,0,0,0,,My stance?
+Dialogue: 0,0:03:49.25,0:03:50.42,Default,,0,0,0,,That stance…
+Dialogue: 0,0:03:51.54,0:03:52.79,Default,,0,0,0,,Now, of all times…
+Dialogue: 0,0:03:52.88,0:03:54.80,Default,,0,0,0,,This is it?
+Dialogue: 0,0:03:54.88,0:03:56.01,Default,,0,0,0,,It's Baki.
+Dialogue: 0,0:03:56.09,0:03:58.30,Default,,0,0,0,,That's Baki Hanma's fighting pose.
+Dialogue: 0,0:03:58.38,0:04:00.38,Default,,0,0,0,,The champion's stance.
+Dialogue: 0,0:04:01.51,0:04:03.89,Default,,0,0,0,,{\i1}Weight on the toes.{\i0}
+Dialogue: 0,0:04:03.97,0:04:06.31,Default,,0,0,0,,{\i1}Feet are set naturally,{\i0}\N{\i1}one forward, one back.{\i0}
+Dialogue: 0,0:04:07.23,0:04:09.52,Default,,0,0,0,,{\i1}The body is turned slightly sideways.{\i0}
+Dialogue: 0,0:04:09.60,0:04:12.31,Default,,0,0,0,,{\i1}The area the opponent sees{\i0}\N{\i1}becomes smaller.{\i0}
+Dialogue: 0,0:04:13.07,0:04:15.49,Default,,0,0,0,,{\i1}The front shoulder covers the chin.{\i0}
+Dialogue: 0,0:04:15.57,0:04:18.12,Default,,0,0,0,,{\i1}It becomes an obstacle for the opponent.{\i0}
+Dialogue: 0,0:04:19.03,0:04:23.79,Default,,0,0,0,,{\i1}The dominant hand is beside the chin.{\i0}\N{\i1}The grip is kept loose, ready to fire.{\i0}
+Dialogue: 0,0:04:23.87,0:04:26.37,Default,,0,0,0,,{\i1}The front hand serves{\i0}\N{\i1}both offense and defense.{\i0}
+Dialogue: 0,0:04:26.45,0:04:28.83,Default,,0,0,0,,{\i1}The form adapts to the situation.{\i0}
+Dialogue: 0,0:04:29.83,0:04:32.54,Default,,0,0,0,,{\i1}In other words, this is the one.{\i0}
+Dialogue: 0,0:04:34.59,0:04:36.13,Default,,0,0,0,,{\i1}I wonder when it started.{\i0}
+Dialogue: 0,0:04:36.21,0:04:40.30,Default,,0,0,0,,{\i1}Rather than inventing it,{\i0}\N{\i1}this stance became a part of me.{\i0}
+Dialogue: 0,0:04:41.01,0:04:43.05,Default,,0,0,0,,{\i1}He doesn't use last-minute tricks.{\i0}
+Dialogue: 0,0:04:43.97,0:04:45.56,Default,,0,0,0,,{\i1}What's he aiming for?{\i0}
+Dialogue: 0,0:04:47.39,0:04:49.81,Default,,0,0,0,,{\i1}Yes. Good.{\i0}
+Dialogue: 0,0:04:49.89,0:04:52.81,Default,,0,0,0,,{\i1}Chinese martial arts{\i0}\N{\i1}run through the whole body.{\i0}
+Dialogue: 0,0:04:53.44,0:04:55.57,Default,,0,0,0,,{\i1}I don't intend to abandon them,{\i0}
+Dialogue: 0,0:04:56.32,0:04:57.82,Default,,0,0,0,,{\i1}but my right leg is impaired,{\i0}
+Dialogue: 0,0:04:58.44,0:05:00.32,Default,,0,0,0,,{\i1}and my left elbow is injured.{\i0}
+Dialogue: 0,0:05:01.32,0:05:03.07,Default,,0,0,0,,{\i1}For now, this will do.{\i0}
+Dialogue: 0,0:05:03.16,0:05:05.83,Default,,0,0,0,,{\i1}Good. I can move.{\i0}
+Dialogue: 0,0:05:06.70,0:05:07.91,Default,,0,0,0,,{\i1}I can move!{\i0}
+Dialogue: 0,0:05:13.42,0:05:16.09,Default,,0,0,0,,{\i1}Even facing Musashi,{\i0}\N{\i1}who intends to cut me down,{\i0}
+Dialogue: 0,0:05:16.96,0:05:19.59,Default,,0,0,0,,{\i1}the feeling that I can move doesn't waver.{\i0}
+Dialogue: 0,0:05:19.67,0:05:21.34,Default,,0,0,0,,Here I go!
+Dialogue: 0,0:05:23.18,0:05:24.35,Default,,0,0,0,,{\i1}Split me in two!{\i0}
+Dialogue: 0,0:05:24.43,0:05:28.35,Default,,0,0,0,,{\i1}Cut me open, Musashi!{\i0}
+Dialogue: 0,0:05:38.03,0:05:38.99,Default,,0,0,0,,You…
+Dialogue: 0,0:05:40.82,0:05:42.74,Default,,0,0,0,,Why don't you pull back?
+Dialogue: 0,0:05:42.82,0:05:44.74,Default,,0,0,0,,Why don't you pull back and cut?
+Dialogue: 0,0:05:44.82,0:05:48.74,Default,,0,0,0,,Are you trying to insult me, Retsu?
+Dialogue: 0,0:05:51.37,0:05:53.00,Default,,0,0,0,,A true warrior.
+Dialogue: 0,0:05:56.21,0:05:58.25,Default,,0,0,0,,{\i1}Yes, Baki.{\i0}
+Dialogue: 0,0:05:59.34,0:06:00.76,Default,,0,0,0,,{\i1}Thank you.{\i0}
+Dialogue: 0,0:06:08.85,0:06:10.52,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:06:10.60,0:06:13.77,Default,,0,0,0,,Retsu, you're a genius!
+Dialogue: 0,0:06:13.85,0:06:15.56,Default,,0,0,0,,Amazing.
+Dialogue: 0,0:06:15.65,0:06:17.53,Default,,0,0,0,,A kick from the feather.
+Dialogue: 0,0:06:17.61,0:06:19.74,Default,,0,0,0,,Wow.
+Dialogue: 0,0:06:19.82,0:06:21.53,Default,,0,0,0,,He really pulled it off.
+Dialogue: 0,0:06:22.32,0:06:23.28,Default,,0,0,0,,{\i1}Baki.{\i0}
+Dialogue: 0,0:06:27.24,0:06:31.54,Default,,0,0,0,,{\i1}That stance, carved into your whole body{\i0}\N{\i1}and refined through experience…{\i0}
+Dialogue: 0,0:06:35.83,0:06:41.59,Default,,0,0,0,,{\i1}It turned the feather into a contradiction{\i0}\N{\i1}of weight and sharpness.{\i0}
+Dialogue: 0,0:06:48.22,0:06:50.14,Default,,0,0,0,,That did serious damage!
+Dialogue: 0,0:06:50.22,0:06:52.22,Default,,0,0,0,,He's not getting up!
+Dialogue: 0,0:06:54.73,0:06:56.90,Default,,0,0,0,,Finish him off!
+Dialogue: 0,0:06:59.57,0:07:00.82,Default,,0,0,0,,{\i1}I will finish him off.{\i0}
+Dialogue: 0,0:07:01.78,0:07:03.66,Default,,0,0,0,,{\i1}This is probably not necessary,{\i0}
+Dialogue: 0,0:07:04.82,0:07:06.16,Default,,0,0,0,,{\i1}but I'll do it anyway!{\i0}
+Dialogue: 0,0:07:13.58,0:07:17.42,Default,,0,0,0,,{\i1}That should also align with your path.{\i0}
+Dialogue: 0,0:07:23.01,0:07:24.01,Default,,0,0,0,,It's mimicry!
+Dialogue: 0,0:07:24.09,0:07:25.93,Default,,0,0,0,,He was playing dead!
+Dialogue: 0,0:07:31.01,0:07:33.93,Default,,0,0,0,,What mimicry that was!
+Dialogue: 0,0:07:34.02,0:07:35.44,Default,,0,0,0,,The cord of his sash…
+Dialogue: 0,0:07:36.31,0:07:39.98,Default,,0,0,0,,Master of all martial arts.\NThis is a binding technique.
+Dialogue: 0,0:07:40.77,0:07:43.11,Default,,0,0,0,,That's a sneak attack! How dirty!
+Dialogue: 0,0:07:43.19,0:07:45.69,Default,,0,0,0,,He tied him up in an instant! Incredible!
+Dialogue: 0,0:07:46.61,0:07:49.20,Default,,0,0,0,,It's also known as {\i1}jojutsu{\i0}.
+Dialogue: 0,0:07:49.78,0:07:51.70,Default,,0,0,0,,It's not even worth mentioning.
+Dialogue: 0,0:07:52.53,0:07:56.20,Default,,0,0,0,,A technique that binds\Nand immobilizes an opponent.
+Dialogue: 0,0:07:56.29,0:08:00.29,Default,,0,0,0,,He just blatantly pulled off\Na sneak attack!
+Dialogue: 0,0:08:00.38,0:08:01.51,Default,,0,0,0,,These martial arts…
+Dialogue: 0,0:08:01.59,0:08:04.22,Default,,0,0,0,,They're on a whole different level.
+Dialogue: 0,0:08:06.30,0:08:10.18,Default,,0,0,0,,Once the start has been signaled\Nand the fight isn't yet over,
+Dialogue: 0,0:08:10.26,0:08:12.14,Default,,0,0,0,,there are no sneak attacks.
+Dialogue: 0,0:08:12.22,0:08:14.47,Default,,0,0,0,,There's nothing mysterious here.
+Dialogue: 0,0:08:15.14,0:08:19.98,Default,,0,0,0,,It's Musashi's legitimate counterattack,\Nexploiting Retsu's lapse in guard.
+Dialogue: 0,0:08:20.06,0:08:22.48,Default,,0,0,0,,{\an8}There's no fault.
+Dialogue: 0,0:08:25.90,0:08:26.98,Default,,0,0,0,,It's over.
+Dialogue: 0,0:08:27.57,0:08:30.74,Default,,0,0,0,,Neither knocked down nor cut down.
+Dialogue: 0,0:08:30.82,0:08:36.24,Default,,0,0,0,,To have one's movement sealed\Nwhile still being able to move
+Dialogue: 0,0:08:36.33,0:08:41.25,Default,,0,0,0,,is a result that must never\Nbefall a martial artist.
+Dialogue: 0,0:08:42.17,0:08:44.01,Default,,0,0,0,,A disgrace among disgraces.
+Dialogue: 0,0:08:44.75,0:08:47.09,Default,,0,0,0,,It's worse than defeat.
+Dialogue: 0,0:08:47.59,0:08:48.76,Default,,0,0,0,,Cut…
+Dialogue: 0,0:08:50.34,0:08:53.51,Default,,0,0,0,,{\an8}Cut me down, Musashi!
+Dialogue: 0,0:08:53.60,0:08:55.44,Default,,0,0,0,,Don't bark.
+Dialogue: 0,0:08:56.18,0:08:58.56,Default,,0,0,0,,Don't be arrogant, Sea King Retsu.
+Dialogue: 0,0:08:58.64,0:09:02.02,Default,,0,0,0,,You don't even have the freedom\Nto be cut anymore.
+Dialogue: 0,0:09:07.86,0:09:11.07,Default,,0,0,0,,Just how many times have I been struck?
+Dialogue: 0,0:09:11.15,0:09:14.61,Default,,0,0,0,,Those ever-changing hands and feet…
+Dialogue: 0,0:09:18.95,0:09:21.29,Default,,0,0,0,,My nose has been shattered.
+Dialogue: 0,0:09:26.71,0:09:29.05,Default,,0,0,0,,We've exchanged blows.
+Dialogue: 0,0:09:30.09,0:09:32.05,Default,,0,0,0,,You dodged and kicked me.
+Dialogue: 0,0:09:32.84,0:09:35.80,Default,,0,0,0,,{\an8}I tricked you and bound you.
+Dialogue: 0,0:09:48.82,0:09:50.45,Default,,0,0,0,,Now I shall cut you.
+Dialogue: 0,0:09:52.32,0:09:53.20,Default,,0,0,0,,He'll cut him…
+Dialogue: 0,0:09:53.28,0:09:55.62,Default,,0,0,0,,Please stop, Musashi!
+Dialogue: 0,0:09:57.03,0:09:58.20,Default,,0,0,0,,He's serious.
+Dialogue: 0,0:09:58.79,0:10:00.21,Default,,0,0,0,,He'll cut him…
+Dialogue: 0,0:10:12.17,0:10:13.21,Default,,0,0,0,,Retsu.
+Dialogue: 0,0:10:21.06,0:10:26.23,Default,,0,0,0,,{\i1}Show me how you dodge{\i0}\N{\i1}a real blade's slash!{\i0}
+Dialogue: 0,0:10:27.77,0:10:28.73,Default,,0,0,0,,{\i1}Here!{\i0}
+Dialogue: 0,0:10:28.82,0:10:33.24,Default,,0,0,0,,{\i1}This is where Xiaoli begins!{\i0}
+Dialogue: 0,0:10:40.33,0:10:42.25,Default,,0,0,0,,He cut his leg!
+Dialogue: 0,0:10:42.33,0:10:44.25,Default,,0,0,0,,It was too fast to see!
+Dialogue: 0,0:10:44.33,0:10:45.25,Default,,0,0,0,,Divine skills…
+Dialogue: 0,0:10:53.76,0:10:55.01,Default,,0,0,0,,Musashi…
+Dialogue: 0,0:10:57.09,0:11:00.39,Default,,0,0,0,,I never thought it'd come to this.
+Dialogue: 0,0:11:01.10,0:11:03.94,Default,,0,0,0,,Xiaoli has been defeated!
+Dialogue: 0,0:11:06.60,0:11:08.77,Default,,0,0,0,,That promise…
+Dialogue: 0,0:11:14.90,0:11:18.78,Default,,0,0,0,,I should've made\Nmy prosthetic leg impossible to cut.
+Dialogue: 0,0:11:18.87,0:11:21.79,Default,,0,0,0,,Don't worry about it. More importantly…
+Dialogue: 0,0:11:21.87,0:11:23.29,Default,,0,0,0,,Yes.
+Dialogue: 0,0:11:24.20,0:11:27.29,Default,,0,0,0,,I thought I brought you down\Nwith a vertical strike.
+Dialogue: 0,0:11:27.37,0:11:30.08,Default,,0,0,0,,{\i1}A shallow cut, just as I expected.{\i0}
+Dialogue: 0,0:11:30.71,0:11:32.29,Default,,0,0,0,,{\i1}Xiaoli worked!{\i0}
+Dialogue: 0,0:11:35.76,0:11:38.43,Default,,0,0,0,,One more slash!
+Dialogue: 0,0:11:39.85,0:11:42.19,Default,,0,0,0,,One more slash, then.
+Dialogue: 0,0:11:43.22,0:11:45.18,Default,,0,0,0,,{\i1}Hands are on the ground.{\i0}
+Dialogue: 0,0:11:45.27,0:11:47.69,Default,,0,0,0,,{\i1}Body bent.{\i0}
+Dialogue: 0,0:11:48.27,0:11:50.19,Default,,0,0,0,,{\i1}Legs are set.{\i0}
+Dialogue: 0,0:11:50.27,0:11:55.19,Default,,0,0,0,,{\i1}The aim is obvious in the posture.{\i0}
+Dialogue: 0,0:11:57.57,0:12:00.45,Default,,0,0,0,,{\i1}The next movement is laid bare.{\i0}
+Dialogue: 0,0:12:01.03,0:12:03.45,Default,,0,0,0,,{\i1}The intention is not hidden.{\i0}
+Dialogue: 0,0:12:04.04,0:12:06.46,Default,,0,0,0,,{\i1}It's no longer a stance.{\i0}
+Dialogue: 0,0:12:07.29,0:12:08.96,Default,,0,0,0,,{\i1}I see.{\i0}
+Dialogue: 0,0:12:10.17,0:12:14.47,Default,,0,0,0,,{\i1}Unfortunately, Sea King Retsu,{\i0}\N{\i1}I cannot trade deaths with you.{\i0}
+Dialogue: 0,0:12:20.68,0:12:21.85,Default,,0,0,0,,{\i1}It stopped?{\i0}
+Dialogue: 0,0:12:22.51,0:12:25.05,Default,,0,0,0,,{\i1}Barehanded, iron fist, dense, amazing,{\i0}
+Dialogue: 0,0:12:25.14,0:12:28.35,Default,,0,0,0,,{\i1}terrifying, hard, trained,{\i0}\N{\i1}grip, solid, formidable.{\i0}
+Dialogue: 0,0:12:28.44,0:12:30.57,Default,,0,0,0,,- He stopped it!\N- The sword stopped!
+Dialogue: 0,0:12:30.65,0:12:31.61,Default,,0,0,0,,The fist!
+Dialogue: 0,0:12:31.69,0:12:33.36,Default,,0,0,0,,- It stopped it!\N- It can't cut!
+Dialogue: 0,0:12:34.19,0:12:35.86,Default,,0,0,0,,{\i1}A mere fist…{\i0}
+Dialogue: 0,0:12:36.44,0:12:38.44,Default,,0,0,0,,{\i1}Raised to such a height…{\i0}
+Dialogue: 0,0:12:40.45,0:12:43.12,Default,,0,0,0,,I've got it, Musashi!
+Dialogue: 0,0:12:45.45,0:12:48.04,Default,,0,0,0,,{\i1}That's right, Sea King Retsu.{\i0}
+Dialogue: 0,0:12:48.12,0:12:50.04,Default,,0,0,0,,{\i1}You've grasped it.{\i0}
+Dialogue: 0,0:12:50.12,0:12:53.42,Default,,0,0,0,,{\i1}In this bladeless era,{\i0}\N{\i1}the fist itself is the sword.{\i0}
+Dialogue: 0,0:13:00.76,0:13:03.89,Default,,0,0,0,,{\i1}Splendid, Sea King Retsu.{\i0}
+Dialogue: 0,0:13:03.97,0:13:05.01,Default,,0,0,0,,- He cut him!\N- He cut him!
+Dialogue: 0,0:13:05.10,0:13:06.64,Default,,0,0,0,,- He cut him!\N- He cut him deep!
+Dialogue: 0,0:13:16.61,0:13:17.53,Default,,0,0,0,,I want to know.
+Dialogue: 0,0:13:20.11,0:13:24.53,Default,,0,0,0,,Is it really all over once you're cut?
+Dialogue: 0,0:13:25.41,0:13:27.45,Default,,0,0,0,,If it's all over, you say?
+Dialogue: 0,0:13:28.12,0:13:30.46,Default,,0,0,0,,You'd die, of course.
+Dialogue: 0,0:13:32.12,0:13:34.29,Default,,0,0,0,,If you get cut, you die eventually.
+Dialogue: 0,0:13:34.92,0:13:36.30,Default,,0,0,0,,I understand that.
+Dialogue: 0,0:13:37.38,0:13:40.30,Default,,0,0,0,,But this single thin sheet of iron…
+Dialogue: 0,0:13:40.38,0:13:43.38,Default,,0,0,0,,Let's say it actually pierces the body.
+Dialogue: 0,0:13:43.89,0:13:50.81,Default,,0,0,0,,Would that alone cause such damage and\Npain to the point you couldn't fight back?
+Dialogue: 0,0:13:53.40,0:13:56.32,Default,,0,0,0,,What do you think, Retsu?
+Dialogue: 0,0:13:57.15,0:13:58.82,Default,,0,0,0,,{\i1}Sword, spear.{\i0}
+Dialogue: 0,0:13:59.94,0:14:04.32,Default,,0,0,0,,Since ancient times, kung fu has been\Ninfested by a blind fear of blades.
+Dialogue: 0,0:14:05.28,0:14:07.07,Default,,0,0,0,,I despise it.
+Dialogue: 0,0:14:09.66,0:14:15.08,Default,,0,0,0,,As long as my head isn't cut off,\Na comeback is still entirely possible.
+Dialogue: 0,0:14:16.92,0:14:20.84,Default,,0,0,0,,No! I will strike back for sure!
+Dialogue: 0,0:14:23.88,0:14:25.34,Default,,0,0,0,,Do you want to try it?
+Dialogue: 0,0:14:25.43,0:14:27.89,Default,,0,0,0,,I don't mind at all!
+Dialogue: 0,0:14:30.93,0:14:34.60,Default,,0,0,0,,Hold on to it. Until the time comes.
+Dialogue: 0,0:14:40.82,0:14:41.82,Default,,0,0,0,,{\i1}This…{\i0}
+Dialogue: 0,0:14:43.57,0:14:45.66,Default,,0,0,0,,{\i1}So that's how it is…{\i0}
+Dialogue: 0,0:14:50.91,0:14:53.12,Default,,0,0,0,,{\i1}This is what it means to cut.{\i0}
+Dialogue: 0,0:14:54.58,0:14:57.25,Default,,0,0,0,,{\i1}And what it means to be cut.{\i0}
+Dialogue: 0,0:15:02.63,0:15:04.51,Default,,0,0,0,,{\i1}The vital point was there.{\i0}
+Dialogue: 0,0:15:06.80,0:15:08.76,Default,,0,0,0,,{\i1}The moment I was knocked upward,{\i0}
+Dialogue: 0,0:15:10.01,0:15:12.22,Default,,0,0,0,,{\i1}I grabbed the blade.{\i0}
+Dialogue: 0,0:15:13.02,0:15:16.86,Default,,0,0,0,,{\i1}My grip loosened for a split second,{\i0}\N{\i1}and I let go of it.{\i0}
+Dialogue: 0,0:15:18.10,0:15:21.19,Default,,0,0,0,,{\i1}Xiaoli. I thought as I turned around.{\i0}
+Dialogue: 0,0:15:23.61,0:15:26.20,Default,,0,0,0,,{\i1}This is where I'll be cut!{\i0}
+Dialogue: 0,0:15:27.86,0:15:29.82,Default,,0,0,0,,{\i1}I sensed the line on my torso.{\i0}
+Dialogue: 0,0:15:30.53,0:15:33.12,Default,,0,0,0,,{\i1}The bare blade slid in, tracing that line.{\i0}
+Dialogue: 0,0:15:34.66,0:15:36.54,Default,,0,0,0,,{\i1}My guts were slashed open.{\i0}
+Dialogue: 0,0:15:38.00,0:15:40.34,Default,,0,0,0,,{\i1}My spine was severed.{\i0}
+Dialogue: 0,0:15:40.42,0:15:42.38,Default,,0,0,0,,{\i1}I felt every bit of it, clearly.{\i0}
+Dialogue: 0,0:15:51.35,0:15:53.14,Default,,0,0,0,,{\i1}No counterattack is possible.{\i0}
+Dialogue: 0,0:15:54.39,0:15:58.02,Default,,0,0,0,,{\i1}Even standing up is far beyond my reach.{\i0}
+Dialogue: 0,0:15:59.27,0:16:01.56,Default,,0,0,0,,{\i1}I learned a lot.{\i0}
+Dialogue: 0,0:16:02.48,0:16:05.23,Default,,0,0,0,,{\i1}I can make use of it next time…{\i0}
+Dialogue: 0,0:16:20.21,0:16:22.34,Default,,0,0,0,,The match is settled!
+Dialogue: 0,0:16:27.59,0:16:31.93,Default,,0,0,0,,{\i1}Even the sound of swallowing saliva{\i0}\N{\i1}felt inappropriate to make.{\i0}
+Dialogue: 0,0:16:32.43,0:16:35.31,Default,,0,0,0,,{\i1}It was an overwhelming silence.{\i0}
+Dialogue: 0,0:16:37.06,0:16:38.69,Default,,0,0,0,,{\i1}They were all ashamed.{\i0}
+Dialogue: 0,0:16:40.23,0:16:43.36,Default,,0,0,0,,{\i1}Ashamed for having witnessed{\i0}\N{\i1}a life-and-death exchange{\i0}
+Dialogue: 0,0:16:43.44,0:16:47.86,Default,,0,0,0,,{\i1}and being able{\i0}\N{\i1}to keep themselves uninvolved.{\i0}
+Dialogue: 0,0:16:52.78,0:16:54.37,Default,,0,0,0,,{\i1}A winner{\i0}
+Dialogue: 0,0:16:55.08,0:16:57.62,Default,,0,0,0,,{\i1}is praised and enthusiastically cheered.{\i0}
+Dialogue: 0,0:16:57.70,0:17:03.41,Default,,0,0,0,,{\i1}People surround them{\i0}\N{\i1}and refuse to leave their side.{\i0}
+Dialogue: 0,0:17:04.79,0:17:06.63,Default,,0,0,0,,{\i1}Yet look at this.{\i0}
+Dialogue: 0,0:17:07.42,0:17:10.38,Default,,0,0,0,,{\i1}No doubt, no hesitation.{\i0}
+Dialogue: 0,0:17:11.09,0:17:13.38,Default,,0,0,0,,{\i1}And no support.{\i0}
+Dialogue: 0,0:17:14.10,0:17:15.73,Default,,0,0,0,,{\i1}Even so,{\i0}
+Dialogue: 0,0:17:16.81,0:17:19.10,Default,,0,0,0,,{\i1}he stands unmatched.{\i0}
+Dialogue: 0,0:17:19.18,0:17:21.35,Default,,0,0,0,,{\i1}Musashi Miyamoto.{\i0}
+Dialogue: 0,0:17:48.09,0:17:49.80,Default,,0,0,0,,{\an8}Look at that.
+Dialogue: 0,0:17:50.80,0:17:53.80,Default,,0,0,0,,He's got great legs.
+Dialogue: 0,0:17:54.68,0:17:57.81,Default,,0,0,0,,This lower body supported
+Dialogue: 0,0:17:59.10,0:18:02.31,Default,,0,0,0,,countless ferocious techniques.
+Dialogue: 0,0:18:05.19,0:18:07.07,Default,,0,0,0,,{\an8}I want to ask everyone.
+Dialogue: 0,0:18:12.82,0:18:16.07,Default,,0,0,0,,Was I wrong?
+Dialogue: 0,0:18:19.74,0:18:21.33,Default,,0,0,0,,Nonsense.
+Dialogue: 0,0:18:21.91,0:18:27.33,Default,,0,0,0,,This match and the use of weapons\Nwere what Retsu himself wished for.
+Dialogue: 0,0:18:28.71,0:18:29.84,Default,,0,0,0,,Tokugawa,
+Dialogue: 0,0:18:29.92,0:18:34.84,Default,,0,0,0,,{\an8}if I were to say you were wrong…
+Dialogue: 0,0:18:38.47,0:18:43.06,Default,,0,0,0,,this guy would jump up\Nand bite my head off.
+Dialogue: 0,0:18:47.31,0:18:50.52,Default,,0,0,0,,Then say it.
+Dialogue: 0,0:18:50.61,0:18:53.86,Default,,0,0,0,,Say that I, Tokugawa, was wrong.
+Dialogue: 0,0:19:16.18,0:19:18.89,Default,,0,0,0,,Say it!
+Dialogue: 0,0:21:15.75,0:21:20.17,Default,,0,0,0,,{\an8}Subtitle translation by: Wataru Uno
